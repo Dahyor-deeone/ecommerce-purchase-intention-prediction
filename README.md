@@ -57,6 +57,20 @@ The project follows a structured analytical workflow:
 6. **Model Evaluation:** Assessing predictive performance using accuracy, precision, recall, F1-score and the confusion matrix.
 7. **Business Interpretation:** Translating model outcomes into business findings and recommendations.
 
+## Project Visualisations
+
+### 1. Page Visits vs. Purchase Outcome
+
+![Page Visits vs Purchase Outcome](images/page-visits-vs-purchase-outcome.png)
+
+### 2. Correlation Between Page Visits and Duration
+
+![Page Visits and Duration Correlation Heatmap](images/page-visits-duration-correlation-heatmap.png)
+
+### 3. Monthly Purchase Conversion Rate
+
+![Monthly Purchase Conversion Rate](images/monthly-purchase-conversion-rate.png)
+
 ## Model Performance
 
 The Logistic Regression model produced the following initial evaluation results:
