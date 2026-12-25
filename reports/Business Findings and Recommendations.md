@@ -4,7 +4,7 @@
 
 This project applies exploratory data analysis and Logistic Regression to the Online Shoppers Purchasing Intention dataset to investigate customer browsing behaviour and predict whether an e-commerce website session will result in a purchase.
 
-The model achieved an accuracy of **65.40%**, a purchase recall of approximately **73.60%**, and a purchase precision of approximately **27%**.
+The model achieved an accuracy of **65.40%**, a purchase recall of approximately **74%**, and a purchase precision of approximately **27%**.
 
 These results indicate that the model can identify a substantial proportion of actual purchasing sessions. However, its relatively low purchase precision means that many sessions predicted as purchases do not ultimately result in a transaction.
 
@@ -14,7 +14,7 @@ The findings provide a starting point for understanding customer conversion beha
 
 ### Purchase Identification
 
-The model achieved approximately **73.60% recall** for purchasing sessions.
+The model achieved approximately **74% recall** for purchasing sessions.
 
 This means it successfully identified a substantial proportion of sessions that resulted in purchases. From a business perspective, this could help identify potential purchasing opportunities that might otherwise be overlooked.
 
