@@ -65,7 +65,7 @@ The Logistic Regression model produced the following initial evaluation results:
 |---|---:|
 | Accuracy | 65.40% |
 | Purchase Precision | 27% |
-| Purchase Recall | 73.60% |
+| Purchase Recall | 74% |
  
 The model demonstrates an ability to identify a substantial proportion of actual purchasing sessions. However, its relatively low purchase precision indicates that further improvements are necessary to increase the reliability of positive purchase predictions.
 
@@ -77,7 +77,7 @@ The analysis highlights the importance of understanding customer browsing behavi
 
 Key observations from the predictive model include:
 
-- The model identifies approximately 73.60% of actual purchasing sessions.
+- The model identifies approximately 74% of actual purchasing sessions.
 - Purchase predictions have a precision of approximately 27%, indicating room for improvement in identifying genuine purchasing outcomes.
 - Model evaluation requires multiple performance metrics, particularly when working with an imbalanced target variable.
 - Classification threshold optimisation presents an opportunity to investigate a more suitable balance between purchase precision and recall.
@@ -100,7 +100,6 @@ Potential areas for further development include:
 
 - Classification threshold optimisation.
 - Feature engineering and selection.
-- Hyperparameter tuning.
 - Exploration of alternative classification algorithms.
 - Validation using additional website session data.
 
