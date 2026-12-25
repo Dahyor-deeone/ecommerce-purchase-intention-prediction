@@ -129,6 +129,6 @@ By examining website visitor behaviour and developing a Logistic Regression mode
 
 The project also highlights the importance of appropriate model evaluation, particularly when dealing with imbalanced classification problems.
 
-**Author:** Oyeniyi Abraham Oromidayo
+**Author:** Oyeniyi Oromidayo Abraham
 
 **Focus Areas:** Business Analytics | Predictive Analytics | Machine Learning | E-commerce Analytics
