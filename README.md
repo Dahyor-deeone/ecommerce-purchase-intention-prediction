@@ -33,6 +33,12 @@ The dataset includes numerical and categorical variables relating to visitor beh
 
 The target variable is **Revenue**, which indicates whether a website session resulted in a purchase.
 
+## Dataset Source
+
+The project uses the Online Shoppers Purchasing Intention Dataset from the UCI Machine Learning Repository.
+
+Source: https://archive.ics.uci.edu/dataset/468/online+shoppers+purchasing+intention+dataset
+
 ## Tools and Technologies
 
 | Tool | Application |
