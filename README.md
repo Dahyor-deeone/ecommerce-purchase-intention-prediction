@@ -103,24 +103,6 @@ Potential areas for further development include:
 - Exploration of alternative classification algorithms.
 - Validation using additional website session data.
 
-## Repository Structure
-
-```text
-ecommerce-purchase-intention-prediction/
-│
-├── notebooks/
-│   └── E-commerce Customer Purchase Intention Prediction.ipynb
-│
-├── reports/
-│   └── Business Findings and Recommendations.md
-│
-├── images/
-│   └── (Project visualisations)
-│
-├── README.md
-└── requirements.txt
-```
-
 ## Conclusion
 
 This project demonstrates the application of exploratory data analysis and predictive modelling to an e-commerce business problem.
