@@ -88,4 +88,4 @@ The analysis provides a foundation for continued work in predictive analytics, c
 
 **Project Focus Areas:** Business Analytics | Predictive Analytics | Machine Learning | E-commerce Analytics
 
-**Author:** Oyeniyi Abraham Oromidayo
+**Author:** Oyeniyi Oromidayo Abraham
